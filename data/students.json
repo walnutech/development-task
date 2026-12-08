@@ -1,0 +1,3300 @@
+{
+ "students": [
+  {
+   "student_id": "stu-01",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Cathedral High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Springfield"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "private Catholic school"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "religious_affiliation",
+     "answer": "Catholic"
+    },
+    {
+     "field_key": "congregation_membership",
+     "answer": "yes, St. Michael's parish"
+    },
+    {
+     "field_key": "program_participation_history",
+     "answer": "Big Brothers Big Sisters since 8th grade — my mentor Denise and I still meet every other Saturday"
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "about 4 years with my mentor",
+     "unit": "years"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "class secretary this year, and I run the service club"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "mostly through the parish — soup kitchen Saturdays, and the Christmas toy drive"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "UMass Amherst is my first choice, I also applied to Westfield State"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.55 weighted",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-02",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "North Stonington, Connecticut — everybody mixes it up with Stonington, it's a different town"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Wheeler High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.45",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "I'm a junior firefighter with the North Stonington volunteer fire department, mostly training and traffic details"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "captain of the robotics team, and I run the pit crew at competitions"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "mechanical engineering"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "UConn, applied, waiting to hear"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-03",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "3.5",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "major_gpa",
+     "answer": "3.6 in my IE courses",
+     "unit": "GPA on a 4.0 scale"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "84",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credits_remaining",
+     "answer": "about 44, so three semesters, I graduate December 2027",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "16",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "college junior"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "industrial engineering"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Purdue, West Lafayette"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four-year university"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "I was in the IISE student chapter but my membership ran out in May, I keep meaning to renew it. Also Tau Beta Pi"
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "Purdue student chapter, Region 5 I think"
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "two years while it was active",
+     "unit": "years"
+    },
+    {
+     "field_key": "nomination_or_sponsorship",
+     "answer": "Dr. Okonkwo, my operations research professor, said he'd write the nomination for me"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "management consulting, that's the whole plan"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "I had an internship at a logistics company in Indianapolis last summer"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "West Lafayette during school, my family's in Gary, Indiana"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen"
+    },
+    {
+     "field_key": "age",
+     "answer": "20",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-04",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "my mom grades my work, it comes out to about a 3.9 unweighted on my transcript",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "homeschool, accredited through the program we use",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "homeschooled — we use Seton Home Study plus a co-op called Fox Valley Classical for labs and speech",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "secondary_credential",
+     "answer": "diploma from the home study program",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Cedarburg, Wisconsin — Ozaukee County",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "17 years, I've never lived anywhere else",
+     "unit": "years"
+    },
+    {
+     "field_key": "age",
+     "answer": "17, I turn 18 in April",
+     "unit": "years"
+    },
+    {
+     "field_key": "amateur_radio_license",
+     "answer": "yes! Technician class, I got it when I was 13 (KD9xxx). I'm studying for General, testing in February",
+     "unit": ""
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "Ozaukee Radio Club and the ARRL. My dad is in the radio club too",
+     "unit": ""
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "Ozaukee Radio Club, W9CQO. ARRL Central Division",
+     "unit": ""
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "4 years in the radio club",
+     "unit": "years"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "UW-Madison. I also applied to Michigan Tech as a backup",
+     "unit": ""
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "already accepted at Madison",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four year university",
+     "unit": ""
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time",
+     "unit": ""
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "electrical engineering",
+     "unit": ""
+    },
+    {
+     "field_key": "standardized_test_score",
+     "answer": "ACT 32 composite (34 math, 29 english)",
+     "unit": "ACT composite score"
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "ham radio mostly. I built a 2 meter J-pole antenna out of copper pipe and I've made contacts in 41 states on 20m. Also I fix old tube radios",
+     "unit": ""
+    },
+    {
+     "field_key": "competition_participation_and_placement",
+     "answer": "ARRL Field Day with the club every June, and our club took 2nd in our class in the 2025 Sweepstakes. I did the state science olympiad electric vehicle event too, 5th",
+     "unit": ""
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "radio club, church youth group, homeschool co-op speech, and I referee youth soccer",
+     "unit": ""
+    },
+    {
+     "field_key": "religious_affiliation",
+     "answer": "Catholic",
+     "unit": ""
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen",
+     "unit": ""
+    },
+    {
+     "field_key": "parental_consent_available",
+     "answer": "yes, my parents are the ones who found this",
+     "unit": ""
+    },
+    {
+     "field_key": "award_event_attendance_availability",
+     "answer": "yes we could drive to a ceremony",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-05",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "2.1 I think. I failed algebra 2 twice which killed it",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing now, I'm passing everything this year",
+     "unit": ""
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Shawnee High School",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Shawnee, Oklahoma — Pottawatomie County",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "diesel mechanics, heavy equipment",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Gordon Cooper Technology Center, the diesel program",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "vocational / technical school",
+     "unit": ""
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "certificate, not a degree",
+     "unit": ""
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "I work at my uncle's shop, been there 3 summers plus after school now",
+     "unit": ""
+    },
+    {
+     "field_key": "employment_tenure",
+     "answer": "3 summers",
+     "unit": "summers worked"
+    },
+    {
+     "field_key": "employer_connection",
+     "answer": "my uncle owns Rowe Diesel out on 177, thats where I work. my mom works at the casino in the cage and my stepdad drives a wrecker",
+     "unit": ""
+    },
+    {
+     "field_key": "tribal_enrollment",
+     "answer": "yes, Citizen Potawatomi Nation, I'm enrolled, I got my card",
+     "unit": ""
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "trucks. me and my uncle rebuilt a 7.3 powerstroke out of a 99 F250, it runs. I also deer hunt",
+     "unit": ""
+    },
+    {
+     "field_key": "athletic_participation",
+     "answer": "played JV football sophomore year then quit, I wrestle varsity at 215",
+     "unit": ""
+    },
+    {
+     "field_key": "criminal_or_disciplinary_record",
+     "answer": "I got suspended 3 days freshman year for fighting. Nothing since then, no arrests or anything",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yeah, tuition at the tech center is cheap but I need tools, a good set is like 4 grand",
+     "unit": ""
+    },
+    {
+     "field_key": "intended_work_location",
+     "answer": "right here in Oklahoma, probably my uncle's shop or a dealership",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-06",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "I start in January so I guess first year student"
+    },
+    {
+     "field_key": "secondary_credential",
+     "answer": "GED, I passed it in June"
+    },
+    {
+     "field_key": "standardized_test_score",
+     "answer": "GED total was around 640, I don't remember each section",
+     "unit": "GED total score"
+    },
+    {
+     "field_key": "age",
+     "answer": "21",
+     "unit": "years"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "McKeesport, PA — Allegheny County"
+    },
+    {
+     "field_key": "homelessness_experience",
+     "answer": "yeah. Junior year I was couch surfing at my cousin's, then me and my mom stayed in a motel on Route 30 for a few months and after that a shelter in Braddock. I have a place now with a roommate"
+    },
+    {
+     "field_key": "hardship_or_adversity_experience",
+     "answer": "we lost our apartment when my mom got sick and couldn't work, and I was working to help with bills instead of going to school, which is why I ended up doing the GED"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "CCAC — the HVAC program at the West Hills center"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted, classes start January"
+    },
+    {
+     "field_key": "prior_college_enrollment_history",
+     "answer": "never been to college before, this is my first time"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "HVAC and refrigeration"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "warehouse in Monroeville, about 35 hours a week, nights"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA — a caseworker at the shelter helped me fill it out"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-07",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "I'll be a first-year student, first time in college"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "enrolled — I already registered for spring classes"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "about a 2.1, that's off my high school transcript before I left",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Napa, California"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "I got my GED in 2025"
+    },
+    {
+     "field_key": "secondary_credential",
+     "answer": "GED"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Napa Valley College"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "community college"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "welding technology, going for the certificate"
+    },
+    {
+     "field_key": "education_gap_or_reentry",
+     "answer": "about a year and a half out of school",
+     "unit": "years"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "part time on a vineyard maintenance crew"
+    },
+    {
+     "field_key": "age",
+     "answer": "19",
+     "unit": "years"
+    },
+    {
+     "field_key": "nontraditional_student_status",
+     "answer": "sort of? I took time off and did the GED instead of finishing regular high school"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing as far as I know, I haven't started classes yet"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-08",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Eastmont High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "East Wenatchee, Washington"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.04, barely",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Central Washington University — I committed, my girlfriend's going there too"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "committed, deposit's in"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, my parents aren't paying for it"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "DECA, and I work at the Dairy Queen like 20 hours a week"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "sports management"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-09",
+   "answers": [
+    {
+     "field_key": "field_of_study",
+     "answer": "pre-nursing. I'm not in the actual nursing program yet, you apply in the spring and I'm waiting"
+    },
+    {
+     "field_key": "program_specialization",
+     "answer": "general studies with the nursing prereqs, I've done A&P 1 and 2"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.3",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "31",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "required_coursework_completed",
+     "answer": "anatomy and physiology 1 and 2, chemistry, microbiology next term — so three so far",
+     "unit": "courses"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "college sophomore"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Three Rivers Community College in Norwich"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Robert E. Fitch High School in Groton"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2025"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Groton, Connecticut"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "age",
+     "answer": "19",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-10",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "first-year student, I start in January"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted, orientation's in December"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "2.8",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Clayton, North Carolina — we're in Johnston County, right over the Wake County line"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Wake Technical Community College"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "HVAC — heating and air"
+    },
+    {
+     "field_key": "first_generation_college_status",
+     "answer": "yeah, nobody in my family finished college"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-11",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted to Southeast Community College for fall"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.2",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Wahoo, Nebraska — Saunders County"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Wahoo High School"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Southeast Community College, Lincoln campus"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "two-year community college"
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "public"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "nutrition and dietetics — I'd like to do culinary nutrition for athletes"
+    },
+    {
+     "field_key": "gender_identity",
+     "answer": "male"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, my folks farm and it's been two bad years"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "FFA, football, and I cook for the FFA breakfast fundraiser"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-12",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Heritage High School in Saginaw Township, Michigan"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2025"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Toledo, Ohio — we moved after my dad got a new job"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "University of Toledo"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "sophomore"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "secondary education, social studies"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "about a 3.3",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yeah, some"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-13",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "returning student — I'm starting a master's after nine years out"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "master's in special education"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Wilmington University"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Dover, Delaware"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "bachelor's in psychology, Delaware State, 2016"
+    },
+    {
+     "field_key": "education_gap_or_reentry",
+     "answer": "about 9 years since I was last in a classroom as a student",
+     "unit": "years"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "full time as a paraprofessional at a middle school, and I coach rec basketball"
+    },
+    {
+     "field_key": "occupational_role",
+     "answer": "paraeducator in a self-contained special education classroom, Capital School District"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "part-time, 6 credits a term — I can't afford to quit my job"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "6 a semester",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "special education teacher, I want my certification in special ed (all concentrations)"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "satisfactory academic progress — I'm brand new so there's not much of a record yet"
+    },
+    {
+     "field_key": "nontraditional_student_status",
+     "answer": "yes, definitely a returning adult student"
+    },
+    {
+     "field_key": "age",
+     "answer": "32",
+     "unit": "years"
+    },
+    {
+     "field_key": "post_award_service_commitment",
+     "answer": "happy to commit to teaching in Delaware schools, that's the whole point for me"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-14",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted at Central Washington, letter came in October"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.7 weighted, our school weights the AP classes",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Wenatchee, Washington — Chelan County"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Wenatchee High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Central Washington University in Ellensburg"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four-year university"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "music education — I'm a trumpet player"
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "trumpet mostly. jazz band, wind ensemble, and I play in the pit orchestra for the musicals"
+    },
+    {
+     "field_key": "competition_participation_and_placement",
+     "answer": "state solo & ensemble twice, got a Division I rating both years"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes — my dad drives truck for an orchard and there are four of us kids"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA"
+    },
+    {
+     "field_key": "enrollment_start_term",
+     "answer": "fall 2027"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-15",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted to UVM"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.4",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Island Pond, Vermont — Essex County, there's maybe a thousand people here"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "honestly not really. my dad's an orthodontist in St. Johnsbury and my parents said they'd cover most of it"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "we did the FAFSA but the counselor said we won't qualify for anything need-based"
+    },
+    {
+     "field_key": "pell_grant_eligibility",
+     "answer": "not Pell eligible"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "environmental science"
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "I trap and fly fish, and I band birds in the spring with a guy from Fish & Wildlife"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-16",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Billings, Montana — Yellowstone County",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "18 years, my whole life",
+     "unit": "years"
+    },
+    {
+     "field_key": "relationship_to_qualifying_person",
+     "answer": "I'm his daughter",
+     "unit": ""
+    },
+    {
+     "field_key": "employer_connection",
+     "answer": "my dad was a firefighter with the Billings Fire Department. He was killed on a call in 2022. My mom is a paraeducator at an elementary school",
+     "unit": ""
+    },
+    {
+     "field_key": "marital_status",
+     "answer": "single / unmarried",
+     "unit": ""
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Billings Senior High School",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Montana State University in Bozeman",
+     "unit": ""
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "public",
+     "unit": ""
+    },
+    {
+     "field_key": "in_state_tuition_classification",
+     "answer": "yes, Montana resident my whole life",
+     "unit": ""
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.0",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, we get survivor benefits but it isn't much",
+     "unit": ""
+    },
+    {
+     "field_key": "hardship_or_adversity_experience",
+     "answer": "losing my dad halfway through high school, my grades dropped that year",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "construction engineering technology",
+     "unit": ""
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time",
+     "unit": ""
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen",
+     "unit": ""
+    },
+    {
+     "field_key": "dependency_status",
+     "answer": "claimed as a dependent by my mom",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-17",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "El Paso, Texas — the east side"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Hanks High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior in high school"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027"
+    },
+    {
+     "field_key": "age",
+     "answer": "17",
+     "unit": "years"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "like a 2.7",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "service_hours_quantity",
+     "answer": "around 140 hours, mostly since sophomore year",
+     "unit": "service hours"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "yeah — food pantry every other Saturday, plus Key Club stuff"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "criminal justice"
+    },
+    {
+     "field_key": "ethnicity_or_ancestry",
+     "answer": "Mexican American / Hispanic"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "parental_consent_available",
+     "answer": "yeah, my mom's fine with me applying"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-18",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Arroyo Grande High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Oceano — we're in the Five Cities area"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gender_identity",
+     "answer": "female"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.78",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "marine biology"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Cal Poly SLO is the dream, also applied to Cal Poly Humboldt"
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "I play upright bass in jazz band and some pit orchestra stuff"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "beach cleanups and tidepool docent days with our Surfrider club"
+    },
+    {
+     "field_key": "first_generation_college_status",
+     "answer": "yes, nobody in my family finished college"
+    },
+    {
+     "field_key": "ethnicity_or_ancestry",
+     "answer": "Mexican American"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes — my mom cleans rooms at a hotel in Pismo"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-19",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "3.4 weighted, my school counts AP on a 5 point scale",
+     "unit": "GPA on a 5.0 scale"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Healdsburg High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "out past Dry Creek, Healdsburg, Sonoma County"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "viticulture and enology"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Fresno State, that's where I'm going"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four year, it's a Cal State"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted, I committed in November"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "4-H since 6th grade, and FFA at school. My mom's an alumni 4-H leader"
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "Dry Creek 4-H Club, and the Healdsburg FFA chapter"
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "6 years in 4-H, 4 years FFA",
+     "unit": "consecutive years"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "I was club president of 4-H this year and FFA chapter treasurer last year"
+    },
+    {
+     "field_key": "competition_participation_and_placement",
+     "answer": "I showed market lambs at the Sonoma County Fair, got reserve champion in 2025, and placed 4th at state in FFA ag sales"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "yes, we do a food bank drive every winter and I help at the fair's junior livestock auction"
+    },
+    {
+     "field_key": "service_hours_quantity",
+     "answer": "maybe 60 or 70 hours a year between 4-H and FFA",
+     "unit": "service hours per year"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "4-H, FFA, and I work weekends in a tasting room doing the dishes and setup"
+    },
+    {
+     "field_key": "employer_connection",
+     "answer": "I work part time at a winery on Westside Road, my dad drives a tractor for a vineyard management company"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "winemaking, I want to be a cellar hand and work up"
+    },
+    {
+     "field_key": "intended_work_location",
+     "answer": "here in Sonoma County"
+    },
+    {
+     "field_key": "age",
+     "answer": "17",
+     "unit": "years"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "some, Fresno is cheaper but we still need help"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-20",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "college sophomore"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "currently enrolled"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.5",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Corvallis, Oregon — Benton County, grew up in Bend"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Oregon State University"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "electrical engineering"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's"
+    },
+    {
+     "field_key": "amateur_radio_license",
+     "answer": "General class. I got my Technician at 13 and upgraded to General at 14"
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "ham radio, basically. I help keep the club repeater running and I do Field Day every June, plus I've taught two license classes for middle schoolers"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "ARRL member, and the OSU amateur radio club. my dad's a ham too"
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "about 5 years",
+     "unit": "years"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "I'm vice president of the campus radio club this year"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time, 16 credits"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-21",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Washington County"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Hurricane High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "2.1",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Utah Tech, probably"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "I work at a hotel out by the highway, part time"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yeah"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-22",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "college freshman"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "currently enrolled"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "2.7",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Eau Claire, Wisconsin (Eau Claire County)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "UW-Eau Claire"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "broadcasting — it's under the communication/journalism department"
+    },
+    {
+     "field_key": "amateur_radio_license",
+     "answer": "Technician class, I got licensed last spring"
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "radio. I have a show on the campus station and I chase DX on 2 meters, though I never learned Morse code"
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "Wisconsin section, Central Division I'm pretty sure"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "ARRL, and the Chippewa Valley radio club"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-23",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "2.9. I had a 3.1 before I took statistics",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "GED, I got it at 18",
+     "unit": ""
+    },
+    {
+     "field_key": "secondary_credential",
+     "answer": "GED",
+     "unit": ""
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "sophomore-ish? I have about two years of credits",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Joliet Junior College",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "two year community college",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Joliet, Illinois. Will County",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "my whole life, 22 years",
+     "unit": "years"
+    },
+    {
+     "field_key": "marital_status",
+     "answer": "married, got married last year",
+     "unit": ""
+    },
+    {
+     "field_key": "relationship_to_qualifying_person",
+     "answer": "spouse — my husband is the union one",
+     "unit": ""
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "my husband is IBEW Local 176. I'm not in anything",
+     "unit": ""
+    },
+    {
+     "field_key": "employer_connection",
+     "answer": "I do medical billing from home part time for a podiatry office, my husband is a journeyman electrician out of the hall",
+     "unit": ""
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "part time, about 24 hours a week from home",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "kind of? together we make around $71,000 but we have a car loan and his tools and rent went up",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "accounting",
+     "unit": ""
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "part time, 2 classes",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA, filed jointly with my husband now",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-24",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "3.62",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Chelan High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Chelan, Washington"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "marketing, I want to do marketing for wineries"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "wine industry, the marketing and tasting room side not the farming side"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Washington State, they have the wine business program"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "applied, waiting to hear back"
+    },
+    {
+     "field_key": "conflict_of_interest_with_sponsor",
+     "answer": "my dad owns a janitorial business and one of his contracts is cleaning the community foundation's office in Wenatchee. He's not an employee there, he just bills them monthly"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "ASB vice president, varsity soccer, and I run the school's Instagram"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "ASB vice president this year, and I was soccer team captain"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "yes, I volunteer at the Chelan Rodeo and the wine festival every year"
+    },
+    {
+     "field_key": "service_hours_quantity",
+     "answer": "around 90 hours over the last two years",
+     "unit": "service hours"
+    },
+    {
+     "field_key": "employer_connection",
+     "answer": "I bus tables at a winery restaurant in summer; my dad's business is his own; mom works at the school district"
+    },
+    {
+     "field_key": "age",
+     "answer": "17",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-25",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "2.8 I think, maybe 2.84",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "I'm a senior, graduating this spring"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Portage Northern High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public high school"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Portage, Michigan (Kalamazoo County)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Kalamazoo Valley Community College"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "community college, two year"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "an associate degree in dental hygiene"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "dental hygiene"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time, or part time if I have to keep working"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "I applied in October, waiting to hear"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, a lot. my mom's on disability"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA, my aunt helped me fill it out"
+    },
+    {
+     "field_key": "hardship_or_adversity_experience",
+     "answer": "my dad died of pancreatic cancer when I was 12 and my mom got sick after that, I've been helping with my little brother"
+    },
+    {
+     "field_key": "single_parent_household",
+     "answer": "it's just me, my mom and my brother since my dad passed"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "part time at Meijer, about 22 hours a week"
+    },
+    {
+     "field_key": "age",
+     "answer": "17",
+     "unit": "years"
+    },
+    {
+     "field_key": "parental_consent_available",
+     "answer": "my mom said she'd sign whatever I need"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-26",
+   "answers": [
+    {
+     "field_key": "college_attended",
+     "answer": "Curry College in Milton, MA"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "sophomore now, junior in the fall"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "elementary education with a moderate disabilities concentration"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.22",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Lowell High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Lowell, Massachusetts (Middlesex County)"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, Curry is expensive and my aid package doesn't cover it all"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA plus Curry's own aid form"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full-time"
+    },
+    {
+     "field_key": "disability_status",
+     "answer": "I'm dyslexic. I had a 504 plan in high school and I'm in the PAL program at Curry"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "teaching — probably special ed in a public elementary school"
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "private, nonprofit"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-27",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "about a 3.4 or 3.5, depends whether they count the semester I was out sick",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "either UNC Asheville or App State, I haven't decided"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "probably nursing, or maybe physical therapy"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Asheville High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Asheville, NC — Buncombe County"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "standardized_test_score",
+     "answer": "1180 on the SAT, I took it twice",
+     "unit": "SAT total score"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "student council, HOSA, and I work at Ingles most weekends"
+    },
+    {
+     "field_key": "medical_diagnosis",
+     "answer": "Crohn's disease, diagnosed sophomore year"
+    },
+    {
+     "field_key": "disability_status",
+     "answer": "I have a 504 plan because of the Crohn's"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yeah, we'd definitely need help"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-28",
+   "answers": [
+    {
+     "field_key": "field_of_study",
+     "answer": "I'm doing a BSN"
+    },
+    {
+     "field_key": "program_specialization",
+     "answer": "it's the RN to BSN bridge, online, I'm in the second semester of it"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.7",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "around 95 counting my LPN coursework",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "6 a term",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "part time, half time really"
+    },
+    {
+     "field_key": "instruction_delivery_mode",
+     "answer": "fully online, I never go to campus"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "returning adult student"
+    },
+    {
+     "field_key": "nontraditional_student_status",
+     "answer": "yes, I'm 38 and working"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "I have a practical nursing certificate, no degree"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "full time nights at a hospital, going on 11 years in healthcare"
+    },
+    {
+     "field_key": "occupational_role",
+     "answer": "LPN on a med-surg floor"
+    },
+    {
+     "field_key": "employment_tenure",
+     "answer": "6 years at this hospital",
+     "unit": "years"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Hattiesburg, Mississippi"
+    },
+    {
+     "field_key": "marital_status",
+     "answer": "married"
+    },
+    {
+     "field_key": "has_dependent_children",
+     "answer": "two teenagers"
+    },
+    {
+     "field_key": "age",
+     "answer": "38",
+     "unit": "years"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "some, tuition reimbursement covers part of it"
+    },
+    {
+     "field_key": "post_award_service_commitment",
+     "answer": "I'd sign something to keep nursing in Mississippi, I'm not going anywhere"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-29",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Wenatchee High School",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2026",
+     "unit": ""
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "incoming freshman, I start in January",
+     "unit": ""
+    },
+    {
+     "field_key": "enrollment_start_term",
+     "answer": "Spring, January 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Central Washington University",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four year",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "business administration, probably marketing",
+     "unit": ""
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "I sang in choir and jazz choir all four years and I still play bass in a cover band with my cousins",
+     "unit": ""
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "choir, jazz choir, and I worked weekends at an orchard packing shed",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Wenatchee, WA — Chelan County",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, I'm paying for most of it myself",
+     "unit": ""
+    },
+    {
+     "field_key": "nontraditional_student_status",
+     "answer": "took like half a gap year working after graduation",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-30",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Saint John Neumann Catholic High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "private Catholic school"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Naples, Florida — Collier County"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.78 weighted, unweighted is more like a 3.6",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "standardized_test_score",
+     "answer": "27 composite on the ACT (took it twice, first time was a 25)",
+     "unit": "ACT composite score"
+    },
+    {
+     "field_key": "service_hours_quantity",
+     "answer": "132 hours logged, Mrs. Diaz in campus ministry has the sheet",
+     "unit": "service hours"
+    },
+    {
+     "field_key": "community_service_record",
+     "answer": "church stuff mostly — parish food drive, two Habitat builds, and I read to kids at the library in the summer"
+    },
+    {
+     "field_key": "required_coursework_completed",
+     "answer": "all 16 of the Bright Futures credits, my counselor checked it off with me in September",
+     "unit": "high school course credits"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "NSHSS (they invited me sophomore year and I joined), Key Club, and National Honor Society"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "biology, pre-med track"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "healthcare — I want to be a pediatrician"
+    },
+    {
+     "field_key": "drug_free_conduct_compliance",
+     "answer": "yes, I can sign that, I've never touched any of it"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-31",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "I never really had a GPA honestly. At Morton I've been getting mostly B's and a C in algebra",
+     "unit": "letter grades only, no scale given"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "GED, I passed it in 2024"
+    },
+    {
+     "field_key": "secondary_credential",
+     "answer": "GED"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "first year of community college, I started this fall"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Morton College over in Cicero"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "community college"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "HVAC — heating and air conditioning"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Berwyn, Illinois. Cook County, been here my whole life"
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "19 years, never lived anywhere else",
+     "unit": "years"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "I work at a tire and brake shop, basically full time"
+    },
+    {
+     "field_key": "homelessness_experience",
+     "answer": "we stayed at my aunt's place for like 8 months after we got evicted, that was 10th grade"
+    },
+    {
+     "field_key": "age",
+     "answer": "19",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-32",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Portage Northern High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Portage, Michigan (Kalamazoo County)"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior, class of 2027"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.63 unweighted",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Albion College — that's where I'm going"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted, early action in November"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "military_service_record",
+     "answer": "my grandpa was in the Army in Vietnam, '68 to '70. He's a veteran, honorable discharge, he still has the paperwork"
+    },
+    {
+     "field_key": "relationship_to_qualifying_person",
+     "answer": "he's my grandfather, so grandchild"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "some — Albion's price is way more than my parents budgeted"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "political science, thinking pre-law"
+    },
+    {
+     "field_key": "athletic_participation",
+     "answer": "varsity swim and dive, 200 free and relays, I'm one of the captains"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "swim captain this year and vice president of our NHS chapter"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "my grandpa's been in American Legion Post 60 forever, and I'm in NHS and jazz band"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-33",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted at Western Connecticut State"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.1",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Groton, Connecticut (New London County)"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Robert E. Fitch High School"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing, no issues"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "criminal justice — I want to go state police"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "law enforcement"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, we filed the FAFSA"
+    },
+    {
+     "field_key": "athletic_participation",
+     "answer": "wrestling, varsity three years, 165"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-34",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "2.9, I'm hoping it rounds up by June",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Central Valley High School in Shasta Lake, it's Gateway Unified"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Shasta Lake, California"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Chico State"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four-year"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "kinesiology, I want to do physical therapy eventually"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "athletic_participation",
+     "answer": "varsity wrestling, 4 years"
+    },
+    {
+     "field_key": "age",
+     "answer": "17",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-35",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Wenatchee High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Wenatchee, Washington — Chelan County"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "religious_affiliation",
+     "answer": "raised Catholic but I don't really practise"
+    },
+    {
+     "field_key": "congregation_membership",
+     "answer": "not anymore, we stopped going a few years back"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.05",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Central Washington University, probably"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "criminal justice"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "I wrestle (145) and I'm in DECA"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-36",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Fredericksburg High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Fredericksburg, Texas, Gillespie County"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.42",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "class_rank",
+     "answer": "top 15% I think, they haven't finalized it",
+     "unit": "percentile of graduating class (top X%)"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "I'm a Dreamer — I'd rather not get into specifics on here"
+    },
+    {
+     "field_key": "immigration_generation_status",
+     "answer": "I was born in Mexico, came here when I was 3"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "can't file the FAFSA, I did the TASFA instead"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Texas State in San Marcos, I already got in"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "accepted"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "education — I want to teach bilingual elementary"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "teaching, hopefully back in the Hill Country"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-37",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "about a 3.1",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "major_gpa",
+     "answer": "2.9 in my engineering courses, thermo killed me",
+     "unit": "GPA on a 4.0 scale"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good academic standing"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "71",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credits_remaining",
+     "answer": "about 55, four semesters",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "15 a term",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "college junior"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's, BSE"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "mechanical engineering"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Mercer University in Macon"
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "private, nonprofit"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four-year university"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "enrolled, I've been there since freshman year"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "enrollment_start_term",
+     "answer": "Fall 2027 is the next year"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Warner Robins, Georgia"
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "20 years, I've never lived anywhere else",
+     "unit": "years"
+    },
+    {
+     "field_key": "in_state_tuition_classification",
+     "answer": "yes, I'm a Georgia resident"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen"
+    },
+    {
+     "field_key": "selective_service_registration",
+     "answer": "yes, registered when I turned 18"
+    },
+    {
+     "field_key": "drug_free_conduct_compliance",
+     "answer": "yes, I can sign that, I don't do any of that"
+    },
+    {
+     "field_key": "student_loan_default_status",
+     "answer": "not in default, I don't owe anything back"
+    },
+    {
+     "field_key": "prior_degree_held",
+     "answer": "just my high school diploma"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA every year"
+    },
+    {
+     "field_key": "pell_grant_eligibility",
+     "answer": "yeah I get a Pell grant, not the full amount though"
+    },
+    {
+     "field_key": "post_award_service_commitment",
+     "answer": "I'm fine committing to work engineering in Georgia after, my family's all here anyway"
+    },
+    {
+     "field_key": "intended_work_location",
+     "answer": "Georgia, probably Atlanta or Warner Robins"
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "I had a co-op at a plant in Macon last summer"
+    },
+    {
+     "field_key": "age",
+     "answer": "20",
+     "unit": "years"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-38",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Vancouver, Washington — right across the river from Portland"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Skyview High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.7",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "ethnicity_or_ancestry",
+     "answer": "white — my mom's side is Norwegian, my great-grandma came over from Bergen"
+    },
+    {
+     "field_key": "cultural_community_involvement",
+     "answer": "we go to the Scandinavian festival every year and I did Norwegian folk dancing when I was little"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "my grandpa's in Sons of Norway, I'm not a member myself"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "mechanical engineering"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Oregon State, or WSU Vancouver if I stay home"
+    },
+    {
+     "field_key": "in_state_tuition_classification",
+     "answer": "I'd be in-state in Washington"
+    },
+    {
+     "field_key": "prior_award_from_sponsor",
+     "answer": "I've never gotten anything from them before"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "some"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-39",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "about a 3.4, I think that's the weighted one on my portal",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Oak Lawn Community High School",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "public",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Oak Lawn, Illinois — Cook County",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "my whole life, 17 years, same house",
+     "unit": "years"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "my parents say money is tight. I think together they make somewhere between like 60 and 70 thousand? My dad does HVAC service and my mom is part time at Jewel",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Moraine Valley first, then transfer somewhere for the bachelor's",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "computer networking / IT",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA, my mom filed it",
+     "unit": ""
+    },
+    {
+     "field_key": "dependency_status",
+     "answer": "claimed as a dependent on my parents' taxes",
+     "unit": ""
+    },
+    {
+     "field_key": "transfer_status",
+     "answer": "plan to transfer to a four year after two years at the community college",
+     "unit": ""
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "esports club, and I fix people's laptops for like $40",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-40",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Grants Pass, Oregon"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Grants Pass High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.4",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "gender_identity",
+     "answer": "male"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "wildlife biology"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Oregon State"
+    },
+    {
+     "field_key": "hobby_or_special_interest",
+     "answer": "fly fishing, and I help band birds with a guy from the local Audubon chapter most weekends in spring"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-41",
+   "answers": [
+    {
+     "field_key": "education_stage",
+     "answer": "college sophomore"
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "currently enrolled"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.1",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Marysville, Ohio (Union County)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Ohio University"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "accounting"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "bachelor's"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "15",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "my parents have been Family Campers and RVers members forever — I'm on their family membership"
+    },
+    {
+     "field_key": "involvement_duration",
+     "answer": "6 years that I can remember going",
+     "unit": "years"
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "the Ohio chapter, we go to the Buckeye campout every summer"
+    },
+    {
+     "field_key": "dependency_status",
+     "answer": "claimed as a dependent on my parents' taxes"
+    },
+    {
+     "field_key": "prior_award_from_sponsor",
+     "answer": "never gotten anything from them before"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-42",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Idaho Falls High School (District 91)"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Idaho Falls"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027"
+    },
+    {
+     "field_key": "age",
+     "answer": "17, I turn 18 in March",
+     "unit": "years"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "2.4",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "College of Eastern Idaho"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "associate degree first, maybe a bachelor's later"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "welding or diesel tech, haven't picked yet"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes — my mom's on disability"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "haven't done the FAFSA yet, my counselor says January"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-43",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "My undergrad CGPA in India was 8.2 out of 10. Here it's an A-/B+ sort of thing, maybe 3.6?",
+     "unit": "GPA on a 10.0 scale"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "graduate student, second year of my master's"
+    },
+    {
+     "field_key": "degree_level_sought",
+     "answer": "master's (MS)"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Rensselaer Polytechnic Institute"
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "private, non-profit"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "civil engineering — structural concentration"
+    },
+    {
+     "field_key": "research_topic",
+     "answer": "seismic retrofitting of older reinforced concrete bridge piers"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "Indian citizen, I'm here on an F-1"
+    },
+    {
+     "field_key": "country_of_citizenship",
+     "answer": "India"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Troy, New York"
+    },
+    {
+     "field_key": "intended_career_field",
+     "answer": "bridge design at a consulting firm; eventually I'd like to work for a state DOT"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "21 graduate credits done",
+     "unit": "graduate credit hours"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-44",
+   "answers": [
+    {
+     "field_key": "college_attended",
+     "answer": "Howard University"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "sophomore"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "biology"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "about a 3.2",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "institution_designation",
+     "answer": "HBCU"
+    },
+    {
+     "field_key": "ethnicity_or_ancestry",
+     "answer": "Black American"
+    },
+    {
+     "field_key": "first_generation_college_status",
+     "answer": "yes — nobody in my family finished a four year degree, my mom did a semester at CCBC and stopped"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "home is Baltimore, Maryland but I live on campus in DC during the year"
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time"
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "campus NAACP chapter, and I tutor middle schoolers in Ward 7 through a program at the chapel"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-45",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Norwich, Vermont — we're like 3 miles from the New Hampshire line, I cross the bridge every morning"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Hanover High School (it's over in New Hampshire)"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.0",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "pottery mostly, wheel-thrown stuff, and some woodworking with my uncle"
+    },
+    {
+     "field_key": "competition_participation_and_placement",
+     "answer": "I had two pieces in a student show at the co-op gallery, didn't place or anything"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "ceramics / studio art"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Maine College of Art is my first choice, or a craft school program"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "kind of, yeah"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-46",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "Fort Knox High School (it's the DoDEA school on post)",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "Department of Defense school",
+     "unit": ""
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "May 2027",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "we live on post at Fort Knox, Kentucky. That's Hardin County I think, part of it might be Meade",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_duration",
+     "answer": "2 years here, we PCS'd from Fort Campbell",
+     "unit": "years"
+    },
+    {
+     "field_key": "military_service_record",
+     "answer": "my dad, US Army, active duty, he's an E-7. He was with the 101st at Campbell before this. My grandpa was Navy",
+     "unit": ""
+    },
+    {
+     "field_key": "relationship_to_qualifying_person",
+     "answer": "I'm his kid",
+     "unit": ""
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.45 weighted",
+     "unit": "GPA on a 4.0 scale weighted"
+    },
+    {
+     "field_key": "standardized_test_score",
+     "answer": "ACT 25 composite, taking it again in December",
+     "unit": "ACT composite score"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "high school senior",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "applied to Kansas State and University of Kentucky, K-State is the one I actually want",
+     "unit": ""
+    },
+    {
+     "field_key": "admission_status",
+     "answer": "applied, haven't heard back from either yet",
+     "unit": ""
+    },
+    {
+     "field_key": "in_state_tuition_classification",
+     "answer": "our home of record is Kansas so I'd be a Kansas resident for tuition",
+     "unit": ""
+    },
+    {
+     "field_key": "rotc_participation",
+     "answer": "JROTC, Army, 3 years, I'm the battalion S-3",
+     "unit": ""
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "JROTC staff position, and I'm a team captain for the raider team",
+     "unit": ""
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "US citizen",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "not really, my dad's pay is fine and I might get some GI Bill transferred",
+     "unit": ""
+    },
+    {
+     "field_key": "parental_consent_available",
+     "answer": "yeah my parents are fine with it, I'm 17 til March",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-47",
+   "answers": [
+    {
+     "field_key": "admission_status",
+     "answer": "I got accepted at U of I already"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "University of Idaho, Moscow"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "agricultural science, probably crop science"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Grangeville High School"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Grangeville, Idaho"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "FFA, and my mom's in the Grange"
+    },
+    {
+     "field_key": "chapter_or_regional_affiliation",
+     "answer": "Grangeville FFA chapter, Idaho"
+    },
+    {
+     "field_key": "enrollment_start_term",
+     "answer": "Fall"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-48",
+   "answers": [
+    {
+     "field_key": "gpa",
+     "answer": "3.55 cumulative. last semester was a 3.8 but freshman fall dragged it down because I was in the hospital for two weeks",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "academic_standing",
+     "answer": "good standing",
+     "unit": ""
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "college sophomore",
+     "unit": ""
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "University of Vermont",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_control",
+     "answer": "public",
+     "unit": ""
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "four year university",
+     "unit": ""
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "dance and psychology, I'm trying to double major but my advisor keeps telling me the credits won't work",
+     "unit": ""
+    },
+    {
+     "field_key": "major_gpa",
+     "answer": "3.9 in my dance courses, more like 3.3 in psych because of statistics",
+     "unit": "GPA on a 4.0 scale"
+    },
+    {
+     "field_key": "credits_completed",
+     "answer": "43",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "credit_hours_enrolled",
+     "answer": "16 this spring",
+     "unit": "semester credit hours per term"
+    },
+    {
+     "field_key": "credits_remaining",
+     "answer": "about 77, so 5 more semesters probably, maybe 6 if the double major happens",
+     "unit": "semester credit hours"
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "dance mostly — modern and contemporary, I've been dancing since I was 4, ballet until my body said no. I choreograph for the student company and I'm doing a piece this spring about chronic illness and being in a body that doesn't cooperate. I also sew a lot of my own costumes",
+     "unit": ""
+    },
+    {
+     "field_key": "extracurricular_participation",
+     "answer": "student dance company (I'm on the choreography board), Crohn's and Colitis Foundation campus chapter, and I'm a note-taker through student accessibility services which also pays a little",
+     "unit": ""
+    },
+    {
+     "field_key": "disability_status",
+     "answer": "chronic illness — Crohn's disease. Also ADHD, diagnosed last year. I have accommodations through the accessibility office",
+     "unit": ""
+    },
+    {
+     "field_key": "medical_diagnosis",
+     "answer": "Crohn's disease, diagnosed at 15, I do infusions every 8 weeks. And ADHD, combined type",
+     "unit": ""
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Burlington, Vermont — Chittenden County. I'm from Keene, New Hampshire originally",
+     "unit": ""
+    },
+    {
+     "field_key": "employment_status",
+     "answer": "work study at the dance department front desk, 8 hours a week",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "FAFSA",
+     "unit": ""
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes, my parents divorced sophomore year of high school and the FAFSA number doesn't reflect what either of them can actually pay",
+     "unit": ""
+    },
+    {
+     "field_key": "competition_participation_and_placement",
+     "answer": "I did a regional college dance festival in New York, my solo got an honorable mention and was picked for the gala concert",
+     "unit": ""
+    },
+    {
+     "field_key": "instruction_delivery_mode",
+     "answer": "in person on campus",
+     "unit": ""
+    },
+    {
+     "field_key": "enrollment_intensity",
+     "answer": "full time",
+     "unit": ""
+    },
+    {
+     "field_key": "in_state_tuition_classification",
+     "answer": "no, I pay out of state, which is the whole problem",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "student_id": "stu-49",
+   "answers": [
+    {
+     "field_key": "high_school_attended",
+     "answer": "I'm homeschooled, my mom teaches me, but I do band and track with Pateros High School"
+    },
+    {
+     "field_key": "high_school_type",
+     "answer": "homeschool, my mom uses an accredited program"
+    },
+    {
+     "field_key": "residence_place",
+     "answer": "Pateros, WA — Okanogan County"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "3.6, my mom keeps the transcript",
+     "unit": "GPA on a 4.0 scale unweighted"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "WVC"
+    },
+    {
+     "field_key": "institution_level",
+     "answer": "community college first, then transfer"
+    },
+    {
+     "field_key": "transfer_status",
+     "answer": "plan to transfer to a four-year after my associate's"
+    },
+    {
+     "field_key": "citizenship_status",
+     "answer": "DACA"
+    },
+    {
+     "field_key": "financial_aid_application_filed",
+     "answer": "WASFA — I can't do the FAFSA"
+    },
+    {
+     "field_key": "athletic_participation",
+     "answer": "track, I run the 800 for Pateros"
+    },
+    {
+     "field_key": "artistic_or_creative_practice",
+     "answer": "trumpet, Pateros High band and pep band"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "ag business, something with orchard management"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  },
+  {
+   "student_id": "stu-50",
+   "answers": [
+    {
+     "field_key": "residence_place",
+     "answer": "Pasco, which is Franklin County, Washington"
+    },
+    {
+     "field_key": "high_school_attended",
+     "answer": "Chiawana High School"
+    },
+    {
+     "field_key": "education_stage",
+     "answer": "senior"
+    },
+    {
+     "field_key": "high_school_graduation_year",
+     "answer": "June 2027"
+    },
+    {
+     "field_key": "gpa",
+     "answer": "about 3.05",
+     "unit": "GPA on a 4.0 scale (weighting unstated)"
+    },
+    {
+     "field_key": "field_of_study",
+     "answer": "ag business"
+    },
+    {
+     "field_key": "college_attended",
+     "answer": "Washington State University"
+    },
+    {
+     "field_key": "organization_membership",
+     "answer": "FFA — I'm our chapter treasurer"
+    },
+    {
+     "field_key": "leadership_record",
+     "answer": "FFA chapter treasurer this year"
+    },
+    {
+     "field_key": "ethnicity_or_ancestry",
+     "answer": "Hispanic, my family's from Michoacán"
+    },
+    {
+     "field_key": "financial_need_demonstrated",
+     "answer": "yes"
+    }
+   ]
+  }
+ ]
+}
